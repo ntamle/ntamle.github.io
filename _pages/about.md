@@ -8,9 +8,7 @@ redirect_from:
 ---
 
 
-Hello! I am an Assistant Professor at [Université Paris Cité](https://u-paris.fr/) and a member of the [Statistics team at LPSM](https://www.lpsm.paris/equipes/stat/index).
-
-My research focuses on optimization and gradient-based methods for machine learning. I am currently interested in the interplay between:
+Hello! I am an Assistant Professor at [Université Paris Cité](https://u-paris.fr/) and a member of the [Statistics team at LPSM](https://www.lpsm.paris/equipes/stat/index). My research focuses on optimization and gradient-based methods for machine learning. I am currently interested in the interplay between:
 
 - Stochastic algorithms for nonsmooth optimization problems
 - Distributional robustness and robustness to outliers
@@ -19,20 +17,11 @@ My research focuses on optimization and gradient-based methods for machine learn
 
 Please feel free to contact me to discuss these or related topics.
 
-## Short Bio
+<br><br>
 
-<div style="font-size: 0.85em;">
+**Short bio.** Previously, I was a postdoctoral researcher in the [DAO team](https://dao-ljk.imag.fr/) at LJK, Université Grenoble Alpes, where I worked on statistical aspects of Wasserstein distributionally robust models. I completed my PhD in October 2023 at the Toulouse School of Economics (TSE) and ANITI, under the supervision of Jérôme Bolte and Édouard Pauwels. My doctoral research focused on stochastic, nonsmooth, and nonconvex optimization for machine learning.
 
-Previously, I was a postdoctoral researcher in the [DAO team](https://dao-ljk.imag.fr/) at LJK, Université Grenoble Alpes, where I worked on statistical aspects of Wasserstein distributionally robust models.
 
-I completed my PhD in October 2023 at the Toulouse School of Economics (TSE) and ANITI, under the supervision of Jérôme Bolte and Édouard Pauwels. My doctoral research focused on stochastic, nonsmooth, and nonconvex optimization for machine learning.
-
-In particular, I studied:
-
-- Convergence guarantees for stochastic algorithms that use automatic differentiation, such as stochastic gradient descent in deep learning
-- Nonsmooth implicit differentiation for optimization layers and hyperparameter selection
-
-</div>
 
 
 \[[CV (fr)](https://ntamle.github.io/cv_tam_le.pdf)\].

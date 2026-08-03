@@ -7,17 +7,39 @@ redirect_from:
   - /about.html
 ---
 
-Hello! I am Assistant Professor at [Université Paris Cité](https://u-paris.fr/) and [LPSM](https://www.lpsm.paris/equipes/stat/index). I work on optimization and gradient methods for machine learning.
 
+Hello! I am an Assistant Professor at [Université Paris Cité](https://u-paris.fr/) and a member of the [Statistics team at LPSM](https://www.lpsm.paris/equipes/stat/index).
 
-Previously, I was a postdoctoral researcher in the team [DAO](https://dao-ljk.imag.fr/), at LJK, Université Grenoble Alpes where I worked on statistical aspects of Wasserstein distributionally robust models. I completed my PhD (October 2023) at Toulouse School of Economics (TSE) and ANITI, supervized by Jérôme Bolte and Edouard Pauwels. I worked on stochastic, nonsmooth and nonconvex optimization in machine learning. Some questions I studied there included convergence guarantees when using automatic differentiation in stochastic algorithms (e.g. SGD in deep learning), and nonsmooth implicit differentiation applied to optimization layers and hyperparameter selection.
+My research focuses on optimization and gradient-based methods for machine learning. I am currently interested in the interplay between:
+
+- Stochastic algorithms for nonsmooth optimization problems
+- Distributional robustness and robustness to outliers
+- Optimal transport
+- Convergence of subdifferentials and set-valued maps
+
+Please feel free to contact me to discuss these or related topics.
+
+## Short Bio
+
+<div style="font-size: 0.85em;">
+
+Previously, I was a postdoctoral researcher in the [DAO team](https://dao-ljk.imag.fr/) at LJK, Université Grenoble Alpes, where I worked on statistical aspects of Wasserstein distributionally robust models.
+
+I completed my PhD in October 2023 at the Toulouse School of Economics (TSE) and ANITI, under the supervision of Jérôme Bolte and Édouard Pauwels. My doctoral research focused on stochastic, nonsmooth, and nonconvex optimization for machine learning.
+
+In particular, I studied:
+
+- Convergence guarantees for stochastic algorithms that use automatic differentiation, such as stochastic gradient descent in deep learning
+- Nonsmooth implicit differentiation for optimization layers and hyperparameter selection
+
+</div>
 
 
 \[[CV (fr)](https://ntamle.github.io/cv_tam_le.pdf)\].
 
 ## Pre-prints
 
-* Graphical stability of set-valued integrals under measure perturbations
+* Graphical stability of set-valued integrals under measure perturbations \[[pre-print](https://arxiv.org/pdf/2607.19035)\] 
 * Convergence of empirical subgradients for optimal transport-based objectives \[[pre-print](https://arxiv.org/pdf/2605.28134)\]
 * Unregularized limit of stochastic gradient method for Wasserstein distributionally robust optimization \[[pre-print](https://arxiv.org/pdf/2506.04948)\]
 

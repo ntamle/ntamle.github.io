@@ -8,14 +8,16 @@ redirect_from:
 ---
 
 
-Hello! I am an Assistant Professor at [Université Paris Cité](https://u-paris.fr/) and a member of the [Statistics team at LPSM](https://www.lpsm.paris/equipes/stat/index). My research focuses on optimization and gradient-based methods for machine learning. I am currently interested in the interplay between:
+## About
 
-- Stochastic algorithms for nonsmooth optimization problems
-- Distributional robustness and robustness to outliers
-- Optimal transport
-- Convergence of subdifferentials and set-valued maps
+Hello! I am an Assistant Professor at [Université Paris Cité](https://u-paris.fr/) and a member of the [Statistics team at LPSM](https://www.lpsm.paris/equipes/stat/index). My research focuses on optimization and gradient-based methods for machine learning. I am currently interested in the following topics and their interplay:
 
-Please feel free to contact me to discuss these or related topics.
+- nonsmooth stochastic gradient methods
+- distributional and outlier robustness
+- optimal transport
+- approximation of subdifferentials and set-valued maps.
+
+I welcome discussions on these topics and related research questions. Please feel free to get in touch.
 
 <br><br>
 

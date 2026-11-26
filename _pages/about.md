@@ -10,7 +10,7 @@ redirect_from:
 
 ## About
 
-Hello! I am an Assistant Professor at [Université Paris Cité](https://u-paris.fr/) and a member of the [Statistics team at LPSM](https://www.lpsm.paris/equipes/stat/index). My research focuses on optimization and gradient-based methods for machine learning. I am currently interested in the following topics and their interplay:
+Hello! I am an Assistant Professor (Maître de conférences) at [Université Paris Cité](https://u-paris.fr/) and a member of the [Statistics team at LPSM](https://www.lpsm.paris/equipes/stat/index). My research focuses on optimization and gradient-based methods for machine learning. I am currently interested in the following topics and their interplay:
 
 - nonsmooth stochastic gradient methods
 - distributional and outlier robustness
@@ -32,7 +32,7 @@ I welcome discussions on these topics and related research questions. Please fee
 
 * Graphical stability of set-valued integrals under measure perturbations \[[pre-print](https://arxiv.org/pdf/2607.19035)\] 
 * Convergence of empirical subgradients for optimal transport-based objectives \[[pre-print](https://arxiv.org/pdf/2605.28134)\]
-* Unregularized limit of stochastic gradient method for Wasserstein distributionally robust optimization \[[pre-print](https://arxiv.org/pdf/2506.04948)\]
+* Entropic smoothing and gradient approximation for Wasserstein distributionally robust optimization \[[pre-print](https://arxiv.org/pdf/2506.04948)\]
 
 ## Publications
 
@@ -54,7 +54,12 @@ I was awarded the [PGMO PhD Award 2024](https://www.fondation-hadamard.fr/en/our
 
 ## Communications
 
-** Convergence of empirical subgradients for optimal transport-based learning, Curves and Surfaces 2026, Saint Malo
+** Wasserstein medians for outlier detection and robustness, Institut de Mathématiques de Bordeaux, Séminaire Images Optimisation et Probabilités 2026
+
+** Convergence of empirical subgradients for optimal transport-based objectives 
+
+* PGMO Days 2026, EDF Lab, Saclay
+* Curves and Surfaces 2026, Saint Malo
 
 **  Inexact subgradient methods for semialgebraic functions, ICCOPT 2025, Los Angeles
 
@@ -100,6 +105,7 @@ From **2024 to 2026**, I taught tutorials and hands-on sessions — *TD* and *TP
 * Numerical Methods, L3 Mathematics/MIASHS
 * Convex Optimization, L3 Mathematics/MIASHS
 * Statistics and Sampling Methods, L3 Mathematics-Education
+* Statistics on R, M1 Statistics
 * Ordinary Differential Equations for Biology, L2 Biology
 
 Between **2020 and 2023**, I taught several tutorials at **Université Toulouse 1 Capitole** and the **Toulouse School of Economics** in the following courses:
